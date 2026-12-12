@@ -1,0 +1,13 @@
+=== refresh start 2026-12-12T08:04:59Z ===
+ROOT=/agent/repos/epam-ai-vacancies
+CLOUD_MODE=1
+DEPLOY_REPO=/agent/repos/epam-ai-vacancies
+Wrote 7323 jobs → /agent/repos/epam-ai-vacancies/data/jobs.json
+Source: https://vacancies.careers.epam.com/api/feed/linkedin
+Lifecycle: +29 ~773 -71 → /agent/repos/epam-ai-vacancies/data/lifecycle-latest.json
+Removed ids for 410: /agent/repos/epam-ai-vacancies/data/removed_ids.json
+Top countries: India=833, Ukraine=556, Poland=503, Mexico=361, Uzbekistan=327, Kazakhstan=322, Georgia=315, Colombia=297
+Wrote /agent/repos/epam-ai-vacancies/data/jobs.json.gz
+Jobs: 7323
+Size: 68.7 MB raw -> 7.1 MB gzip (90% smaller)
+IndexNow skipped: PUBLIC_BASE_URL / RENDER_EXTERNAL_URL not set
